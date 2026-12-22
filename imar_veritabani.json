@@ -15502,5 +15502,99 @@
                 "giren_m2": 378.94
             }
         ]
+    },
+    "ÇİFTLİK | Ada: 1561 - Parsel: 60": {
+        "filename": "ImarDurumuRaporu_1797940000277.pdf",
+        "mahalle": "ÇİFTLİK",
+        "ada": "1561",
+        "parsel": "60",
+        "toplam_alan": 596.01,
+        "terk_yapilmis_mi": false,
+        "fonksiyonlar": [
+            {
+                "fonksiyon_adi": "KONUT ALANI",
+                "taks": 0.0,
+                "kaks": 0.0,
+                "giren_m2": 0.0
+            },
+            {
+                "fonksiyon_adi": "KONUT ALANI",
+                "taks": 0.3,
+                "kaks": 0.3,
+                "giren_m2": 279.44
+            },
+            {
+                "fonksiyon_adi": "KONUT ALANI",
+                "taks": 0.3,
+                "kaks": 0.4,
+                "giren_m2": 99.04
+            }
+        ]
+    },
+    "ÇİFTLİK | Ada: 1561 - Parsel: 61": {
+        "filename": "ImarDurumuRaporu_1797939993973.pdf",
+        "mahalle": "ÇİFTLİK",
+        "ada": "1561",
+        "parsel": "61",
+        "toplam_alan": 483.05,
+        "terk_yapilmis_mi": false,
+        "fonksiyonlar": [
+            {
+                "fonksiyon_adi": "KONUT ALANI",
+                "taks": 0.0,
+                "kaks": 0.0,
+                "giren_m2": 0.0
+            },
+            {
+                "fonksiyon_adi": "KONUT ALANI",
+                "taks": 0.3,
+                "kaks": 0.4,
+                "giren_m2": 271.95
+            }
+        ]
+    },
+    "ÇİFTLİK | Ada: 1561 - Parsel: 59": {
+        "filename": "ImarDurumuRaporu_1797939989010.pdf",
+        "mahalle": "ÇİFTLİK",
+        "ada": "1561",
+        "parsel": "59",
+        "toplam_alan": 1162.11,
+        "terk_yapilmis_mi": false,
+        "fonksiyonlar": [
+            {
+                "fonksiyon_adi": "KONUT ALANI",
+                "taks": 0.0,
+                "kaks": 0.0,
+                "giren_m2": 0.0
+            },
+            {
+                "fonksiyon_adi": "KONUT ALANI",
+                "taks": 0.3,
+                "kaks": 0.4,
+                "giren_m2": 701.07
+            }
+        ]
+    },
+    "ÇİFTLİK | Ada: 1561 - Parsel: 58": {
+        "filename": "ImarDurumuRaporu_1797939982657.pdf",
+        "mahalle": "ÇİFTLİK",
+        "ada": "1561",
+        "parsel": "58",
+        "toplam_alan": 1207.08,
+        "terk_yapilmis_mi": false,
+        "fonksiyonlar": [
+            {
+                "fonksiyon_adi": "KONUT ALANI",
+                "taks": 0.0,
+                "kaks": 0.0,
+                "giren_m2": 0.0
+            },
+            {
+                "fonksiyon_adi": "KONUT ALANI",
+                "taks": 0.3,
+                "kaks": 0.4,
+                "giren_m2": 846.2
+            }
+        ]
     }
 }
